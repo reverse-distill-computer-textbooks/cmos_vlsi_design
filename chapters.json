@@ -1,0 +1,67 @@
+[
+  {
+    "title": "1. Introduction",
+    "file": "chapters/01-introduction.md"
+  },
+  {
+    "title": "2. MOS Transistor Theory",
+    "file": "chapters/02-transistor-theory.md"
+  },
+  {
+    "title": "3. CMOS Processing Technology",
+    "file": "chapters/03-processing.md"
+  },
+  {
+    "title": "4. Delay",
+    "file": "chapters/04-delay.md"
+  },
+  {
+    "title": "5. Power",
+    "file": "chapters/05-power.md"
+  },
+  {
+    "title": "6. Interconnect",
+    "file": "chapters/06-interconnect.md"
+  },
+  {
+    "title": "7. Robustness",
+    "file": "chapters/07-robustness.md"
+  },
+  {
+    "title": "8. Circuit Simulation",
+    "file": "chapters/08-simulation.md"
+  },
+  {
+    "title": "9. Combinational Circuit Design",
+    "file": "chapters/09-combinational.md"
+  },
+  {
+    "title": "10. Sequential Circuit Design",
+    "file": "chapters/10-sequential.md"
+  },
+  {
+    "title": "11. Datapath Subsystems",
+    "file": "chapters/11-datapath.md"
+  },
+  {
+    "title": "12. Array Subsystems",
+    "file": "chapters/12-arrays.md"
+  },
+  {
+    "title": "13. Special-Purpose Subsystems",
+    "file": "chapters/13-infrastructure.md"
+  },
+  {
+    "title": "14. Design Methodology and Tools",
+    "file": "chapters/14-methodology.md"
+  },
+  {
+    "title": "15. Testing, Debugging, and Verification",
+    "file": "chapters/15-testing.md"
+  },
+  {
+    "title": "Appendix A. Hardware description languages",
+    "file": "chapters/appendix-a-hdl.md",
+    "part": "Appendix"
+  }
+]
